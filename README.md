@@ -1,34 +1,33 @@
-# Архитектор стиля речи (TOV-Arhitect RU)
+# Стиль речи
 
-Skill для ИИ-агентов и пошаговая инструкция для обычного чата. Собирает точный паспорт твоего Tone-of-Voice по реальным постам, письмам или расшифровкам голосовых, чтобы любая модель писала твоим живым голосом, а не как шаблонный бот.
+Снимет твою манеру с твоих же текстов, чтобы нейронка писала твоим голосом.
+
+Skill для ИИ-агентов и инструкция для обычного чата. Один из бесплатных бонусов к подаркам на [neurolaunch.ru/gifts](https://neurolaunch.ru/gifts/?g=8&utm_source=github&utm_medium=readme&utm_campaign=gifts).
 
 ## Что делает
 
-- Работает строго по 5 шагам с подтверждением на каждом этапе (не сваливает всё в одну простыню)
-- Разбирает твои живые тексты и вытаскивает ритм, тональность, речевые обороты и паттерны
-- Выставляет точные оценки по 11 параметрам стиля (от 1 до 10: формальность, сторителлинг, образность, напор, скромность, активный залог и др.)
-- Использует **только дословные цитаты** из твоих материалов, ничего не придумывая
-- Собирает готовый паспорт Tone-of-Voice, который можно вставлять в любой чат или проект
+- Разбирает 3-5 твоих текстов или расшифровки голосовых
+- Все примеры берёт из твоих цитат
+- Собирает паспорт стиля с образцами и блоком для вставки в любой чат
+- Проверяет себя на пробном тексте и правит по твоему ответу
 
 ## Поставить за 2 минуты, без кода
 
 1. Скачай [tov-architect-ru.zip](https://github.com/NeuroLaunch-AI/tov-architect-ru/releases/latest/download/tov-architect-ru.zip). Архив не распаковывай.
-2. В Claude.ai открой **Settings -> Capabilities** и включи **Code execution and file creation**.
-3. Открой **Customize -> Skills**, нажми **+ Create skill -> Upload a skill** и выбери ZIP.
-4. В новом чате напиши: "Собери мой паспорт Tone-of-Voice" и приложи 2-3 своих поста или расшифровки голосовых.
+2. В Claude открой **Settings -> Capabilities** и включи **Code execution and file creation** (в новом меню **Create and edit files**).
+3. Открой **[Plugins](https://claude.ai/plugins)**, нажми **Add -> Upload plugin** и выбери ZIP. Если в меню вместо Plugins стоит Customize: **Customize -> Skills -> + -> Create skill -> Upload a skill**. [Справка Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+4. В новом чате напиши: "Собери мой стиль речи по этим текстам: [вставь тексты]".
 
-Нет Claude? Открой `SKILL.md`, скопируй текст ниже блока `---` и вставь в начало нового чата ChatGPT или Gemini.
+Нет Claude? Возьми короткий промпт [на странице подарков](https://neurolaunch.ru/gifts/?g=8&utm_source=github&utm_medium=readme&utm_campaign=gifts) или скопируй `SKILL.md` без блока между `---` в инструкции проекта ChatGPT.
 
-## Установка в Claude Code / Codex / агенты
+## Claude Code и другие агенты
 
 ```bash
 git clone https://github.com/NeuroLaunch-AI/tov-architect-ru.git ~/.claude/skills/tov-architect-ru
 ```
 
-## Хочешь, чтобы этот стиль был навсегда вшит в твою Agent OS?
+## Кто сделал
 
-В обычном чате паспорт стиля приходится загружать снова и снова. В своей Agent OS паспорт Tone-of-Voice живёт в памяти твоего личного агента в Telegram на твоём сервере: надиктовал мысль голосом, а агент сразу собрал пост, письмо или сценарий твоим голосом.
+Иван Суранов, [NeuroLaunch_AI](https://t.me/NeuroLaunch_AI). Устал вставлять инструкции в каждый чат, посмотри [Таппи](https://neurolaunch.ru/agent/): личный ИИ-агент в Telegram на твоём сервере, который помнит твой продукт, клиентов и стиль.
 
-- Подробнее про Agent OS: https://neurolaunch.ru/agent/
-- Все 5 бесплатных ИИ-инструментов: https://neurolaunch.ru/gifts/
-- Канал Ивана Суранова: https://t.me/NeuroLaunch_AI
+Лицензия MIT.
